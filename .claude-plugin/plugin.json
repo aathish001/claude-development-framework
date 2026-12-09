@@ -1,0 +1,7 @@
+{
+  "name": "dev-framework",
+  "version": "1.0.0",
+  "description": "Minimal and secure software development framework",
+  "license": "MIT",
+  "author": { "name": "Aathish" }
+}

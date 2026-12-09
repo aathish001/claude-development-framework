@@ -1,0 +1,13 @@
+{
+  "name": "dev-framework",
+  "owner": {
+    "name": "Aathish",
+    "github": "<your-github-username>"
+  },
+  "plugins": [
+    {
+      "name": "dev-framework",
+      "source": "<fill in after running: claude plugin validate --profile directory>"
+    }
+  ]
+}
